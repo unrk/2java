@@ -6,7 +6,7 @@
 
 ## C'est quoi ce projet ?
 
-Salut ! Alors voilà, c'est mon projet de Java pour le cours de 2ème année. L'idée c'est de créer une appli de gestion d'inventaire pour une chaîne de magasins fictive appelée "iStore ltd".
+Salut ! Alors voilà, c'est notre projet de Java pour le cours de 2ème année. On a bossé à deux dessus et l'idée c'était de créer une appli de gestion d'inventaire pour une chaîne de magasins fictive appelée "iStore ltd".
 
 En gros, ça permet de :
 - Gérer plusieurs magasins avec leur stock
@@ -131,7 +131,7 @@ Les admins gèrent une liste d'emails autorisés à s'inscrire. Si ton email n'e
 
 ## Architecture technique
 
-J'ai essayé de faire un truc propre avec une séparation en couches :
+On a essayé de faire un truc propre avec une séparation en couches :
 
 1. **Model** - Les classes de données (User, Store, Item, etc.)
 2. **DAO** - L'accès à la base de données (les requêtes SQL)
@@ -152,7 +152,7 @@ SQLite avec 5 tables :
 
 ## Sécurité
 
-J'ai fait gaffe à quelques trucs niveau sécu :
+On a fait gaffe à quelques trucs niveau sécu :
 - Les mots de passe sont hashés (SHA-256) avec un sel unique par utilisateur
 - On stocke jamais le mot de passe en clair
 - Système de whitelist pour contrôler les inscriptions
@@ -175,9 +175,9 @@ J'ai fait gaffe à quelques trucs niveau sécu :
 
 ---
 
-## Auteur
+## Auteurs
 
-Projet réalisé dans le cadre du cours de Java 2ème année à **SUPINFO Paris**.
+Projet réalisé en binôme dans le cadre du cours de Java 2ème année à **SUPINFO Paris**.
 
 ---
 
